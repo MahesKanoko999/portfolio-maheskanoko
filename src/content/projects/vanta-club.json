@@ -1,0 +1,70 @@
+{
+	"order": 1,
+	"name": "Vanta Club",
+	"title": "Vanta Club.",
+	"category": "FINTECH APP",
+	"tech": "REACT",
+	"listLabel": "Vanta Club — Fintech",
+	"client": "Vanta Club",
+	"year": "2025",
+	"role": "Product Design & Frontend",
+	"stack": "React · TypeScript · D3",
+	"heroImage": "https://images.unsplash.com/photo-1541462608143-67571c6738dd?q=80&w=2070&auto=format&fit=crop",
+	"heroAlt": "Vanta Club fintech dashboard",
+	"summary": "A members-only finance club needed an app that felt less like a bank and more like a backstage pass.",
+	"body": [
+		"Vanta Club curates investment opportunities for a private community of founders. Their old app was a generic banking template: functional, forgettable, and completely at odds with the exclusivity of the brand.",
+		"I rebuilt the product around a dark, editorial interface with custom D3 data visualisations — every chart designed by hand, every transition choreographed. Numbers became the hero, not the chrome around them."
+	],
+	"facts": [
+		{
+			"label": "(01) Challenge",
+			"title": "Template fatigue",
+			"text": "Members compared the old app to \"every other neobank\". Retention was leaking at the dashboard — the first screen people saw."
+		},
+		{
+			"label": "(02) Approach",
+			"title": "Data as identity",
+			"text": "Custom chart language, kinetic number transitions, and a typography-first layout that treats portfolio data like front-page news.",
+			"highlight": true
+		},
+		{
+			"label": "(03) Outcome",
+			"title": "A product worth the fee",
+			"text": "Shipped in six weeks. Session length doubled in the first month, and the app became Vanta's main argument in sales calls."
+		}
+	],
+	"gallery": [
+		{
+			"src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Dashboard analytics view",
+			"wide": true
+		},
+		{
+			"src": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Mobile trading screens"
+		},
+		{
+			"src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Portfolio analytics on laptop"
+		}
+	],
+	"results": [
+		{
+			"value": "+212%",
+			"caption": "— increase in daily engagement within the first month after launch."
+		},
+		{
+			"value": "4.9",
+			"caption": "— average App Store rating, up from 3.6 on the previous release."
+		},
+		{
+			"value": "6 wks",
+			"caption": "— from blank canvas to production, design and build included."
+		}
+	],
+	"quote": {
+		"text": "Mahes didn't just redesign our app; he redefined how our users interact with us. It was a creative awakening for our whole team.",
+		"author": "Jonas K., CEO at Vanta Club"
+	}
+}

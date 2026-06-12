@@ -1,0 +1,70 @@
+{
+	"order": 3,
+	"name": "Halcyon",
+	"title": "Halcyon.",
+	"category": "SAAS LANDING",
+	"tech": "WEBFLOW",
+	"listLabel": "Halcyon — SaaS Landing",
+	"client": "Halcyon HQ",
+	"year": "2026",
+	"role": "Art Direction & Webflow Dev",
+	"stack": "Webflow · Lottie · GSAP",
+	"heroImage": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=2070&auto=format&fit=crop",
+	"heroAlt": "Halcyon SaaS landing page",
+	"summary": "A scheduling startup losing demo bookings to a landing page that explained everything and sold nothing.",
+	"body": [
+		"Halcyon's product was strong, but the old landing page read like documentation: nine sections of features, zero story. Visitors understood the tool and still left without booking a demo.",
+		"We rebuilt the page around one narrative — \"your calendar, finally quiet\" — with a single scroll journey in Webflow: bold claims, live product moments, and one unmissable call to action."
+	],
+	"facts": [
+		{
+			"label": "(01) Challenge",
+			"title": "Feature soup",
+			"text": "Nine equal sections meant no hierarchy. The demo button competed with twelve other links above the fold."
+		},
+		{
+			"label": "(02) Approach",
+			"title": "One story, one CTA",
+			"text": "A single scroll narrative with oversized type, product UI woven into the copy, and the demo booking as the only destination.",
+			"highlight": true
+		},
+		{
+			"label": "(03) Outcome",
+			"title": "The page became the pitch",
+			"text": "Sales now opens calls by scrolling the landing page. Built and shipped in a two-week sprint, fully editable in Webflow."
+		}
+	],
+	"gallery": [
+		{
+			"src": "https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Landing page design exploration",
+			"wide": true
+		},
+		{
+			"src": "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Team working on the build"
+		},
+		{
+			"src": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Responsive layouts"
+		}
+	],
+	"results": [
+		{
+			"value": "3.1×",
+			"caption": "— more demo bookings per visitor compared to the old page."
+		},
+		{
+			"value": "92",
+			"caption": "— Lighthouse performance score on mobile, animations included."
+		},
+		{
+			"value": "2 wks",
+			"caption": "— from kickoff to launch, handed off fully editable in Webflow."
+		}
+	],
+	"quote": {
+		"text": "Every agency promised us 'clean and modern'. Mahes promised us a page people would remember — and our booking calendar proves he delivered.",
+		"author": "Priya R., Head of Growth at Halcyon HQ"
+	}
+}

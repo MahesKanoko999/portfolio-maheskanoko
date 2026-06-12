@@ -1,0 +1,155 @@
+---
+// Navbar dengan dua varian:
+// - "overlay": transparan di atas hero (homepage), teks putih
+// - "solid": sticky di halaman detail, teks gelap + tombol kembali
+interface Props {
+	variant?: "overlay" | "solid";
+	counter?: string;
+}
+
+const { variant = "overlay", counter } = Astro.props;
+---
+
+{
+	variant === "overlay" ? (
+		<nav class="site-nav overlay">
+			<div class="nav-left">- an independent creative.</div>
+			<div class="nav-center">
+				<a href="/#expertise">Skills</a>
+				<a href="/#works">Projects</a>
+				<a href="/#testimonials">Clients</a>
+			</div>
+			<div class="nav-right">
+				<a href="/#contact">Hire Me</a>
+			</div>
+		</nav>
+	) : (
+		<nav class="site-nav solid">
+			<a href="/" class="nav-back">
+				<span class="nav-back-arrow">←</span> Mahes Kanoko
+			</a>
+			{counter && <span class="nav-count">{counter}</span>}
+			<a href="/#contact" class="nav-hire">
+				Hire Me
+			</a>
+		</nav>
+	)
+}
+
+<style>
+	.site-nav {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 2rem 4vw;
+		z-index: 100;
+		font-size: var(--text-sm);
+		transition:
+			padding 0.3s ease,
+			color 0.3s ease,
+			background 0.3s ease,
+			transform 0.4s ease;
+	}
+
+	.site-nav.overlay {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		color: var(--white);
+		font-weight: 400;
+	}
+
+	.site-nav.solid {
+		position: sticky;
+		top: 0;
+	}
+
+	/* Saat sudah scroll: latar blur + teks gelap */
+	.site-nav.nav-scrolled {
+		background: rgba(244, 243, 239, 0.85);
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		color: var(--text-dark);
+		padding: 1.1rem 4vw;
+		border-bottom: 1px solid var(--border-light);
+	}
+
+	/* Sembunyi saat scroll ke bawah, muncul lagi saat scroll ke atas */
+	.site-nav.nav-hidden {
+		transform: translateY(-100%);
+	}
+
+	.nav-left {
+		flex: 1;
+	}
+
+	.nav-center {
+		flex: 1;
+		display: flex;
+		justify-content: center;
+		gap: 3vw;
+	}
+
+	.nav-right {
+		flex: 1;
+		display: flex;
+		justify-content: flex-end;
+	}
+
+	.nav-back {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		font-weight: 600;
+	}
+
+	.nav-back-arrow {
+		display: inline-block;
+		transition: transform 0.3s;
+	}
+
+	.nav-back:hover .nav-back-arrow {
+		transform: translateX(-4px);
+	}
+
+	.nav-count {
+		color: var(--gray-text);
+	}
+
+	.nav-hire {
+		font-weight: 600;
+		border-bottom: 1px solid currentColor;
+		padding-bottom: 2px;
+	}
+
+	@media (max-width: 900px) {
+		.nav-center,
+		.nav-count {
+			display: none;
+		}
+	}
+</style>
+
+<script>
+	const nav = document.querySelector(".site-nav");
+	let lastY = window.scrollY;
+
+	window.addEventListener(
+		"scroll",
+		() => {
+			if (!nav) return;
+			const y = window.scrollY;
+
+			nav.classList.toggle("nav-scrolled", y > 80);
+
+			if (y > lastY && y > 300) {
+				nav.classList.add("nav-hidden");
+			} else {
+				nav.classList.remove("nav-hidden");
+			}
+			lastY = y;
+		},
+		{ passive: true },
+	);
+</script>

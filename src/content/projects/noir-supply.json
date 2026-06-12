@@ -1,0 +1,70 @@
+{
+	"order": 2,
+	"name": "Noir Supply",
+	"title": "Noir Supply.",
+	"category": "E-COMMERCE",
+	"tech": "SHOPIFY",
+	"listLabel": "Noir Supply — E-commerce",
+	"client": "Noir Supply",
+	"year": "2025",
+	"role": "Design & Shopify Build",
+	"stack": "Shopify · Liquid · GSAP",
+	"heroImage": "https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=2070&auto=format&fit=crop",
+	"heroAlt": "Noir Supply e-commerce experience",
+	"summary": "A streetwear label with a savage voice was stuck inside a polite, cookie-cutter Shopify theme.",
+	"body": [
+		"Noir Supply built a cult following on attitude — but their store looked like everyone else's. Product pages buried the photography, and the checkout funnel quietly bled customers on mobile.",
+		"I tore the theme down to its Liquid bones and rebuilt it: full-bleed lookbook grids, oversized type, and GSAP-driven product reveals. Fast enough for impulse buys, loud enough for the brand."
+	],
+	"facts": [
+		{
+			"label": "(01) Challenge",
+			"title": "Polite by default",
+			"text": "The stock theme flattened every drop into a beige grid. Nothing about the store said \"limited\", and nothing moved."
+		},
+		{
+			"label": "(02) Approach",
+			"title": "Lookbook first",
+			"text": "Editorial layouts that treat each drop like a magazine cover, with motion that rewards scrolling and a two-tap mobile checkout.",
+			"highlight": true
+		},
+		{
+			"label": "(03) Outcome",
+			"title": "Drops that sell out",
+			"text": "The first release on the new store sold out in 48 hours — without a single change to the ad budget."
+		}
+	],
+	"gallery": [
+		{
+			"src": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Retail store interior",
+			"wide": true
+		},
+		{
+			"src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Product detail photography"
+		},
+		{
+			"src": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=2070&auto=format&fit=crop",
+			"alt": "Storefront branding"
+		}
+	],
+	"results": [
+		{
+			"value": "+147%",
+			"caption": "— conversion rate uplift across the store after relaunch."
+		},
+		{
+			"value": "0.9s",
+			"caption": "— Largest Contentful Paint on mobile, down from 3.4 seconds."
+		},
+		{
+			"value": "48 hrs",
+			"caption": "— time for the first drop on the new store to sell out completely."
+		}
+	],
+	"quote": {
+		"text": "We needed bold, and he gave us savage. Our website finally matches the passion behind our startup's voice.",
+		"author": "Selene T., Founder of Noir Supply"
+	}
+}
